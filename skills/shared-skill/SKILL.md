@@ -5,4 +5,4 @@ description: A sample skill that exists in two repositories.
 
 # shared-skill
 
-Version two from repository A (after tag v1.0.0).
+Version three from repository A (after the branch and tag moved).
