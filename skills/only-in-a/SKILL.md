@@ -5,4 +5,4 @@ description: A sample skill that exists only in repository A.
 
 # only-in-a
 
-Plain text.
+Plain text, second version (tagged v2.0.0).
